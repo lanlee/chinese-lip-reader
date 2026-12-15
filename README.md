@@ -36,6 +36,8 @@ npm run dev
 
 > 提示：浏览器调用摄像头（`getUserMedia`）在非 localhost 环境下要求 **HTTPS**，Google Cloud Run 会自动提供 HTTPS 域名，非常适合手机/平板在医院病床旁直接打开测试。
 
+[![Run on Google Cloud](https://deploy.cloud.run/button.svg)](https://deploy.cloud.run/?git_repo=https://github.com/lanlee/chinese-lip-reader)
+
 ### 方式一：使用内置脚本一键部署（推荐）
 
 ```bash
